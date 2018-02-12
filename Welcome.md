@@ -5,6 +5,6 @@ xquiz is a set of utilities for generating multiple choice quizzes using XML.
 # Sample Question Bank
 [[Question bank tutorial]]
 # Sample Quiz
-[Quiz tutorial]
+[[Quiz tutorial]]
 # Sample Quiz Forms
-[Quiz Form tutorial]
+[[Quiz Form tutorial]]
